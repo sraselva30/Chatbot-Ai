@@ -1,0 +1,33 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Service account & credential JSON files
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*-firebase-adminsdk-*.json
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# SQLite database
+*.db
+*.db.bak*
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
